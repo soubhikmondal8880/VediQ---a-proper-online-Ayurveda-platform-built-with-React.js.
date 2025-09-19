@@ -1,0 +1,34 @@
+{
+  "files": {
+    "main.css": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/css/main.5a1a5971.css",
+    "main.js": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/js/main.8d3dc601.js",
+    "static/media/Ashwagandha.webp": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/Ashwagandha.c957eaaab71d5896c564.webp",
+    "static/media/coldcough.jpeg": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/coldcough.3fa8769edc73dd99d9b9.jpeg",
+    "static/media/product5.jpg": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/product5.00aba09188f3fdada49f.jpg",
+    "static/media/herbals.jpg": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/herbals.e0af8d75051fa2286a62.jpg",
+    "static/media/dr.Ananya.avif": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/dr.Ananya.c05bda0e69d43fc68c6f.avif",
+    "static/media/logo.png": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/logo.1caf375128c94e426af7.png",
+    "static/media/juices.jpg": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/juices.74b8e1626ee5b97759c9.jpg",
+    "static/media/product7.jpg": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/product7.42b7aade4f984c321a7f.jpg",
+    "static/media/immunityBooster.jpg": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/immunityBooster.08cafcd1b8ae31184031.jpg",
+    "static/media/hair.webp": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/hair.b0b59aa095a2fcacc2ac.webp",
+    "static/media/product2.webp": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/product2.b5df57928b9ae3d16be8.webp",
+    "static/media/product6.jpg": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/product6.b22ace740bbf6c7623b2.jpg",
+    "static/media/product10.webp": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/product10.43310a06df115d090e56.webp",
+    "static/media/product1.avif": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/product1.c0e254900a833eb49888.avif",
+    "static/media/healthandwealth.avif": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/healthandwealth.db810e3b93e3643a0792.avif",
+    "static/media/churnas.webp": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/churnas.d6feec83aa4be05d7fb5.webp",
+    "static/media/product3.webp": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/product3.2e13f6a6961e4273c5f8.webp",
+    "static/media/product4.webp": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/product4.d41f6d02d071efbe8f69.webp",
+    "static/media/honey.jpg": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/honey.2bc6479002dcd7450d3f.jpg",
+    "static/media/diabeties.jpeg": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/diabeties.3a6a4ae8b9cbf5f9b8f2.jpeg",
+    "static/media/dr.arvind.jpeg": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/media/dr.arvind.a176cc728ff78e58b319.jpeg",
+    "index.html": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/index.html",
+    "main.5a1a5971.css.map": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/css/main.5a1a5971.css.map",
+    "main.8d3dc601.js.map": "/VediQ---a-proper-online-Ayurveda-platform-built-with-React.js/static/js/main.8d3dc601.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5a1a5971.css",
+    "static/js/main.8d3dc601.js"
+  ]
+}
