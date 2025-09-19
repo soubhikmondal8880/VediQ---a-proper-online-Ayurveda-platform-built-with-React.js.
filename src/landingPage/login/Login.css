@@ -1,0 +1,146 @@
+/* ===== Background image like signup page ===== */
+.login-bg {
+  background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") 
+    no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Lucida Console", "Courier New", monospace;
+  padding: 10px;
+}
+
+/* ===== Center Card with opacity ===== */
+.login-card {
+  background: rgba(255, 255, 255, 0.92);
+  padding: 35px 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  width: 380px;
+  max-width: 100%;
+  animation: fadeIn 0.9s ease-in-out;
+  transition: transform 0.3s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== Fade-in effect ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Title ===== */
+.login-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* ===== Input fields ===== */
+.login-form input,
+.password-wrapper input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-family: "Lucida Console", "Courier New", monospace;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.login-form input:focus,
+.password-wrapper input:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.25);
+}
+
+/* ===== Password wrapper for eye icon ===== */
+.password-wrapper {
+  position: relative;
+  width: 100%;
+  margin: 10px 0;
+}
+
+.password-wrapper input {
+  padding-right: 40px; /* space for eye icon */
+  margin: 0; /* align with email box */
+}
+
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* ===== Error message ===== */
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 10px;
+  text-align: center;
+  animation: shake 0.3s ease-in-out;
+}
+
+/* ===== Shake animation ===== */
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+/* ===== Submit button ===== */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.login-btn:hover {
+  background: linear-gradient(135deg, #0056b3, #003f88);
+  transform: translateY(-2px);
+}
+
+/* ===== Extra links ===== */
+.login-extra {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.login-extra a {
+  color: #007bff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.login-extra a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 420px) {
+  .login-card { padding: 25px 20px; }
+  .login-title { font-size: 20px; }
+  .login-btn { font-size: 15px; padding: 10px; }
+  .login-form input { padding: 10px; }
+}

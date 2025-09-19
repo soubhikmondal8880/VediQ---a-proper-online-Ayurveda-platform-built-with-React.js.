@@ -1,0 +1,174 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  padding-top: 70px; /* prevent content from hiding behind navbar */
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background-color: #e2e7d7;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.logo img {
+  height: 40px;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  position: relative;
+}
+
+/* Free Consultation Button */
+.consultation-btn {
+  background-color: #4CAF50;
+  color: white !important;
+  padding: 8px 16px;
+  border-radius: 5px;
+  margin-left: 20px;
+  transition: background 0.3s ease-in-out;
+}
+
+.consultation-btn:hover {
+  background-color: #43a047;
+}
+
+/* Nav Icons */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  margin-left: 20px;
+}
+
+.nav-icons a {
+  margin-left: 20px;
+  color: #333;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+
+/* Active Link Styling */
+.active-link {
+  color: #ff5722 !important;
+  font-weight: bold;
+}
+
+/* Underline Animation */
+.active-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #ee5020, #fc9904);
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s ease-in-out;
+}
+
+.active-link:hover::after,
+.active-link.active-link::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links,
+  .nav-icons {
+    display: none;
+    width: 100%;
+  }
+
+  .nav-links.active,
+  .nav-icons.active {
+    display: flex;
+    flex-direction: column;
+    background-color: #e2e7d7;
+    padding: 10px 0;
+    width: 100%;
+  }
+
+  .nav-links a,
+  .consultation-btn,
+  .nav-icons a {
+    padding: 10px 20px;
+    width: 100%;
+    text-align: left;
+  }
+
+  .hamburger {
+    display: block;
+    align-self: flex-end;
+  }
+}
+/* Nav Links Hover Effect */
+.nav-links a:hover {
+  color: #ff5722; /* change text color on hover */
+  transition: color 0.3s ease-in-out;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background: #ff5722;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s ease-in-out;
+}
+
+.nav-links a:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Consultation Button Hover (already exists, can enhance) */
+.consultation-btn:hover {
+  background-color: #43a047; /* darker green */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Nav Icons Hover */
+.nav-icons a:hover {
+  color: #ff5722; /* change icon color */
+  transform: scale(1.2); /* slight zoom effect */
+  transition: transform 0.3s ease, color 0.3s ease;
+}

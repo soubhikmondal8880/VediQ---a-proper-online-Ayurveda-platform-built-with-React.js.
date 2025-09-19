@@ -1,0 +1,199 @@
+/* AboutUs.css */
+
+/* Container */
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  background: #c7e2d2; /* very soft green background */
+  font-family: "Lucida Console", "Courier New", monospace;
+}
+
+/* Card */
+.about-card {
+  max-width: 900px;
+  background: #000000be;
+  border-radius: 18px;
+  padding: 50px 40px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Title */
+.about-title {
+  font-size: 2.4rem;
+  color: #1f3b2e; /* dark green */
+  margin-bottom: 25px;
+  text-align: center;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #2e7d32, #4caf50);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Paragraph text */
+.about-text {
+  font-size: 1.15rem;
+  color: #d4b7b7;
+  line-height: 1.8;
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+/* Highlight text */
+.highlight {
+  color: #388e3c; /* accent green */
+  font-weight: bold;
+}
+
+/* Grid for Mission & Vision */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-bottom: 45px;
+}
+
+/* Individual box */
+.about-box {
+  background: #e6f4ea; /* soft greenish box */
+  border-radius: 14px;
+  padding: 25px 20px;
+  transition: box-shadow 0.3s ease, transform 0.3s ease, background 0.3s ease;
+}
+
+.about-box h2 {
+  font-size: 1.45rem;
+  margin-bottom: 12px;
+  color: #2e7d32;
+}
+
+.about-box p {
+  color: #555;
+  line-height: 1.65;
+}
+
+.about-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  background: #d8efd5; /* subtle hover color change */
+}
+
+/* Offer Section */
+.about-offer {
+  margin-bottom: 35px;
+}
+
+.about-offer h2 {
+  font-size: 1.55rem;
+  margin-bottom: 18px;
+  color: #2e7d32;
+  background: linear-gradient(90deg, #43a047, #66bb6a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.about-offer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-offer li {
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  font-size: 1.08rem;
+  color: #2f4f2f;
+  background: #f0faf4; /* subtle background */
+  transition: background 0.3s ease, transform 0.2s ease, color 0.3s ease;
+}
+
+.about-offer li:hover {
+  background: #d8efd5;
+  transform: translateX(5px);
+  color: #1b5e20;
+}
+
+.about-offer li:last-child {
+  margin-bottom: 0;
+}
+.about-logo {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.about-logo img {
+  width: 120px; /* adjust size */
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.about-logo img:hover {
+  transform: scale(1.05);
+}
+
+
+/* Footer */
+.about-footer {
+  font-size: 1.15rem;
+  color: #333;
+  font-style: italic;
+  text-align: center;
+  margin-top: 30px;
+  background: linear-gradient(90deg, #2e7d32, #4caf50);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-card {
+    padding: 30px 25px;
+  }
+
+  .about-title {
+    font-size: 2rem;
+  }
+
+  .about-text {
+    font-size: 1.05rem;
+  }
+
+  .about-box h2 {
+    font-size: 1.3rem;
+  }
+
+  .about-offer h2 {
+    font-size: 1.4rem;
+  }
+}
+.about-logo-box {
+  text-align: center; 
+  
+  padding: 12px;
+  border-radius: 8px;
+  margin: 15px auto 25px auto; /* center with auto margin */
+  width: fit-content; /* box shrinks around logo */
+}
+
+.about-logo-box img {
+  width: 130px;
+  height: auto;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.about-logo-box img:hover {
+  transform: scale(1.05);
+}
+

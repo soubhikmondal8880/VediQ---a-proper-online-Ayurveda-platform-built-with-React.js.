@@ -1,0 +1,104 @@
+.awards-section {
+  padding: 70px 20px;
+  text-align: center;
+  font-family: "Lucida Console", "Courier New", monospace;
+  background: linear-gradient(to right, #f8faf8, #f1fdf5);
+}
+
+.awards-title {
+  font-size: 34px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #166534;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.awards-title::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background: gold;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+.awards-intro {
+  max-width: 700px;
+  margin: 0 auto 50px;
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+}
+
+.awards-timeline {
+  position: relative;
+  max-width: 900px;
+  margin: auto;
+  padding: 20px 0;
+}
+
+.awards-timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  background: gold;
+  transform: translateX(-50%);
+}
+
+.award-item {
+  position: relative;
+  width: 50%;
+  padding: 20px 40px;
+  box-sizing: border-box;
+}
+
+.award-item:nth-child(odd) {
+  left: 0;
+  text-align: right;
+}
+
+.award-item:nth-child(even) {
+  left: 50%;
+  text-align: left;
+}
+
+.award-year {
+  font-size: 20px;
+  font-weight: bold;
+  color: #166534;
+  background: rgb(255, 196, 0);
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.award-content {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.award-content:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.award-name {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #166534;
+}
+
+.award-description {
+  font-size: 14px;
+  color: #555;
+}

@@ -1,0 +1,155 @@
+/* Full Page Wrapper */
+.payment-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e6f0ea 0%, #f4f8f4 100%);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+}
+
+/* Payment Card */
+.payment-card {
+  background: #fff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  max-width: 450px;
+  width: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.payment-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.18);
+}
+
+.payment-card h2 {
+  text-align: center;
+  color: #2d572c;
+  margin-bottom: 25px;
+}
+
+/* Product Summary */
+.product-summary {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.product-summary img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product-summary h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #1e4620;
+}
+
+.product-summary p {
+  margin: 5px 0 0 0;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* Payment Form */
+.payment-form h3 {
+  margin-bottom: 15px;
+  color: #2d572c;
+  font-size: 20px;
+  text-align: center;
+}
+
+.payment-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.payment-form input:focus {
+  border: 2px solid #2d572c;
+}
+
+/* Expiry & CVV */
+.expiry-cvv {
+  display: flex;
+  gap: 10px;
+}
+
+.expiry-cvv input {
+  flex: 1;
+}
+
+/* Pay Button */
+.payment-form button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #2d572c, #1b3819);
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.payment-form button:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Payment Done Page */
+.payment-done {
+  text-align: center;
+  background: #fff;
+  padding: 50px 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.payment-done h1 {
+  font-size: 2.5rem;
+  color: #2d572c;
+  margin-bottom: 20px;
+}
+
+.payment-done p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #1e4620;
+}
+
+.payment-done button {
+  padding: 12px 25px;
+  background: #2d572c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.payment-done button:hover {
+  transform: scale(1.05);
+  background: #1b3819;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .payment-card {
+    padding: 25px;
+  }
+}

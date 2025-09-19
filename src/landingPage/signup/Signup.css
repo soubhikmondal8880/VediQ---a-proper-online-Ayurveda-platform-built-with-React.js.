@@ -1,0 +1,119 @@
+/* Full background */
+.signup-bg {
+  background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e")
+    no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card with opacity */
+.signup-card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  width: 380px;
+  animation: fadeIn 1s ease-in-out;
+  box-sizing: border-box; /* ✅ prevents inner elements from overflowing */
+  overflow: hidden;       /* ✅ makes sure nothing sticks out */
+}
+
+/* Fade-in effect */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.signup-title {
+  text-align: center;
+  font-family: "Lucida Console", "Courier New", monospace;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Label styling */
+.signup-form label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  font-family: "Lucida Console", "Courier New", monospace;
+}
+
+/* Input & textarea */
+.signup-form input,
+.signup-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;   /* ✅ extra spacing so labels don’t touch boxes */
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-family: "Lucida Console", "Courier New", monospace;
+  transition: border-color 0.3s;
+  box-sizing: border-box; /* ✅ ensures padding doesn't push outside */
+}
+
+.signup-form input:focus,
+.signup-form textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Password input with eye emoji */
+.password-wrapper {
+  position: relative;
+  width: 100%;
+  margin-bottom: 12px; /* ✅ ensures spacing below password field */
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding-right: 40px;
+  box-sizing: border-box;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Error text */
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Submit button */
+.signup-btn {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: "Lucida Console", "Courier New", monospace;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 8px; /* ✅ gives breathing space above button */
+}
+
+.signup-btn:hover {
+  background: #0056b3;
+}
